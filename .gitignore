@@ -1,0 +1,9 @@
+# Original instance backups stay outside this portfolio.
+*.xml
+*.mp4
+*.zip
+.env
+.env.*
+private/
+backups/
+.DS_Store
